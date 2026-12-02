@@ -1,0 +1,6 @@
+{
+  "name": "Eric's Squeegee Clean — North Texas Window & Exterior Care",
+  "description": "Family-owned residential, lakefront, and commercial window cleaning, gutter clearing, and solar panel washing serving Graham, Possum Kingdom Lake, Graford, and Olney, TX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
